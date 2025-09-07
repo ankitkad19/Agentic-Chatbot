@@ -1,0 +1,11 @@
+langchain
+langchain-openai
+requests
+asyncio
+dotenv
+groq
+tiktoken
+openai
+langchain-community
+langchain-groq
+duckduckgo-search
